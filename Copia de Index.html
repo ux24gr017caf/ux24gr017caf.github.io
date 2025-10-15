@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Diseño Web</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ccff00;
+    }
+
+    .container {
+      width: 100%;
+      height: 100vh;
+      display: none;
+      flex-direction: column;
+      background-color: #0074cc;
+      padding: 20px;
+      color: #000;
+    }
+
+    .active {
+      display: flex;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      background-color: #0074cc;
+    }
+
+    .logo {
+      font-size: 2em;
+      font-weight: bold;
+      color: #ccff00;
+      cursor: pointer;
+    }
+
+    .menu-buttons button {
+      background-color: #00ff88;
+      border: none;
+      padding: 10px 20px;
+      margin-left: 10px;
+      font-weight: bold;
+      cursor: pointer;
+      color: white;
+      border-radius: 5px;
+    }
+
+    .section-content {
+      background-color: #76eec6;
+      margin-top: 20px;
+      padding: 30px;
+      flex: 1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .text {
+      max-width: 60%;
+    }
+
+    .text h2 {
+      margin-bottom: 10px;
+    }
+
+    .text p, .text li {
+      margin-bottom: 10px;
+      font-size: 1em;
+    }
+
+    img {
+      max-width: 35%;
+      height: auto;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .box {
+      background-color: #0080ff;
+      color: white;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    .box h3 {
+      background-color: #00cc66;
+      padding: 5px;
+      margin-bottom: 10px;
+      text-align: center;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Página Principal -->
+  <div class="container active" id="inicio">
+    <div class="menu">
+      <div class="logo" onclick="mostrar('inicio')">DISEÑO WEB</div>
+      <div class="menu-buttons">
+        <button onclick="mostrar('que-es')">¿QUÉ ES EL DISEÑO WEB?</button>
+        <button onclick="mostrar('caracteristicas')">CARACTERÍSTICAS</button>
+      </div>
+    </div>
+    <div class="section-content">
+      <div class="text">
+        <h2>Proceso de diseño web</h2>
+        <ul>
+          <li><strong>Planificación:</strong> Definir objetivos, público meta, contenido y estructura (mapa del sitio).</li>
+          <li><strong>Diseño:</strong> Crear el diseño visual (mockups) y los elementos gráficos.</li>
+          <li><strong>Desarrollo:</strong> Construir el sitio web utilizando lenguajes de programación y CMS como WordPress.</li>
+          <li><strong>Pruebas:</strong> Evaluar la funcionalidad y la experiencia del usuario en diferentes dispositivos.</li>
+          <li><strong>Lanzamiento y mantenimiento:</strong> Publicar el sitio y realizar actualizaciones.</li>
+        </ul>
+      </div>
+      <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="Monitor">
+    </div>
+  </div>
+
+  <!-- ¿Qué es el diseño web? -->
+  <div class="container" id="que-es">
+    <div class="menu">
+      <div class="logo" onclick="mostrar('inicio')">DISEÑO WEB</div>
+      <div class="menu-buttons">
+        <button onclick="mostrar('que-es')">¿QUÉ ES EL DISEÑO WEB?</button>
+        <button onclick="mostrar('caracteristicas')">CARACTERÍSTICAS</button>
+      </div>
+    </div>
+    <div class="section-content">
+      <div class="text">
+        <p>El diseño de página web es la planificación y creación de la apariencia, estructura y funcionalidad de un sitio web para que sea profesional, atractivo y fácil de usar para los visitantes en cualquier dispositivo.</p>
+        <p>Un buen diseño web incluye elementos como la paleta de colores, tipografías, imágenes y la disposición del contenido para crear una experiencia de usuario positiva y cumplir los objetivos del negocio.</p>
+      </div>
+      <img src="https://cdn-icons-png.flaticon.com/512/609/609803.png" alt="Diseño Web">
+    </div>
+  </div>
+
+  <!-- Características -->
+  <div class="container" id="caracteristicas">
+    <div class="menu">
+      <div class="logo" onclick="mostrar('inicio')">DISEÑO WEB</div>
+      <div class="menu-buttons">
+        <button onclick="mostrar('que-es')">¿QUÉ ES EL DISEÑO WEB?</button>
+        <button onclick="mostrar('caracteristicas')">CARACTERÍSTICAS</button>
+      </div>
+    </div>
+    <div class="section-content">
+      <div class="grid">
+        <div class="box">
+          <h3>IDENTIDAD VISUAL</h3>
+          <p>Cómo interactúan los usuarios con la página, incluyendo botones, formularios y navegación.</p>
+        </div>
+        <div class="box">
+          <h3>DISEÑO DE INTERFAZ</h3>
+          <p>Colores, tipografías e imágenes que crean una marca sólida y profesional.</p>
+        </div>
+        <div class="box">
+          <h3>EXPERIENCIA DE USUARIO</h3>
+          <p>Facilidad para encontrar lo que se necesita, haciendo el sitio intuitivo y rápido.</p>
+        </div>
+        <div class="box">
+          <h3>LAYOUT</h3>
+          <p>Distribución visual de los elementos para guiar al usuario y crear equilibrio.</p>
+        </div>
+        <div class="box">
+          <h3>ADAPTABILIDAD</h3>
+          <p>Correcto funcionamiento en distintos dispositivos: móviles, tabletas y PCs.</p>
+        </div>
+        <div class="box">
+          <h3>OPTIMIZACIÓN</h3>
+          <p>Imágenes y videos optimizados para no afectar la velocidad del sitio.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script de navegación -->
+  <script>
+    function mostrar(id) {
+      const secciones = document.querySelectorAll('.container');
+      secciones.forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+</body>
+</html>
+
